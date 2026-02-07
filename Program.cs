@@ -4,6 +4,7 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Программа запущена. Версия 1.0.1!");
+        Console.WriteLine("Результат: " + Summator(10, 5));
     }
+    public static int Summator(int a, int b) => a + b;
 }
